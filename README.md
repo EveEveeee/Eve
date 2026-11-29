@@ -48,6 +48,15 @@ Projects, product experiments, and contributions to more reliable AI workflows.
 
 每日精选 AI 产品 / 模型 / Agent 动态（自动更新）。
 
+### 2026-11-29
+
+- **[腾讯混元发布 Hy3D 3.6：面向专业创作优化高模几何与 PBR 贴图](https://tech.cnr.cn/techgd/20261127/t20261127_527885591.shtml)** — 11 月 27 日，腾讯混元发布 3D 生成模型 Hy3D 3.6。与通过写代码、组合图元来建模的通用语言模型不同，它作为原生 3D 模型在训练阶段直接学习几何、纹理与材质分布，官方称重点提升了高模表面平整度、部件结构清晰度以及 PBR 材质贴图质量，更适合角色、生物、服装和复杂道具。该模型已上线腾讯云 Token Hub 提供 API，并接入腾讯 AI 创意智能体 Miora、游戏资产生成平台 LAP 与影视平台 WorkRally；官方产品页显示最高可生成约 200 万面的水密网格，纹理贴图最高支持 8K。 _(腾讯混元 / 央广网)_
+- **[小米汽车发布世界模型 2.0，已用于合成数据与闭环仿真](https://xiaomiautoworldmodel.github.io/CausalWorldModel/)** — 11 月 27 日，小米汽车发布 Xiaomi Auto World Model 2.0：将多视角视频生成、物理交互建模、三维场景重建与动作建模纳入同一因果世界模型，支持 1—7 路摄像头，训练语料约 1260 万段视频片段。项目介绍显示，该模型在 PAI-Bench-G 上的驾驶与机器人视频生成评分分别为 78.0 和 77.1；在 1000 个闭环仿真场景中，E2E-WM-RL 方案碰撞率为 0.4%、场景完成率 96.3%，优于对比方法 ST-JEPA-E2E 的 1.2% 与 95.2%。官方称已交付超过 20 万段合成数据用于感知模型训练，并用于在仿真中复现真实事故、做定向优化。 _(小米汽车 / IT之家)_
+- **[蚂蚁灵波发布 LingBot-Map 2.0 并开源导航模型 LingBot-Navi](https://technology.robbyant.com/lingbot-navi)** — 11 月 27 日，蚂蚁集团旗下蚂蚁灵波发布流式三维重建模型 LingBot-Map 2.0，并开源带跨任务空间记忆的导航模型 LingBot-Navi。Map 2.0 可从单目 RGB 画面实时建图，并在模型内部通过几何上下文重塑（GCR）修正累积漂移，无需外接优化后端；在公里级数据集 VBR 的 7 条长轨迹上，处理到保留关键帧的 75% 时触发一次纠偏，已处理部分的平均绝对轨迹误差由 13.57 米降至 6.63 米，单张 RTX 5090 上在线推理约 27.51 帧/秒。Navi 将沿途观测存成可跨任务复用的三维空间记忆，在 GOAT-Bench 上成功率为 56.09%。技术报告、代码、Map 2.0 Pure Streaming 权重、Navi 权重及 511 个真实场景数据已开源。 _(蚂蚁灵波 / 量子位)_
+- **[豆包工作独家接入剪映官方插件，支持一句话完成视频剪辑](https://www.ithome.com/1/033/208.htm)** — 11 月 27 日，豆包官方宣布「豆包工作」独家接入剪映官方插件：用户在电脑端侧栏的「插件」中搜索「剪映」，可用一句话描述需求，完成删减重复内容、处理口误、添加字幕等剪辑，并继续通过对话修改，或打开剪映多轨草稿做细调；也可调用剪映 Hub，将文稿、脚本或商品图做成科普动画、知识短视频、短漫剧或营销短片。官方称，近期首次接入插件并完成登录的用户有机会获得 200 剪映积分体验优惠。 _(IT之家)_
+- **[火山引擎：豆包大模型已服务八成国内头部电视厂商](https://www.ithome.com/1/033/718.htm)** — 11 月 27 日，字节跳动火山引擎宣布，豆包大模型已服务八成国内头部电视厂商，创维、长虹、海信、TCL 等品牌已推出搭载该模型的量产电视。方案由实时语音智能体理解用户需求并调用搜索与技能，云端智能体处理长程任务，也可接入品牌自建的观影、学习、健康等智能体。官方称，2026 年双十一期间，上述品牌的豆包大模型版电视在抖音电商渠道整体销售额破亿。 _(IT之家)_
+- **[知乎与 DeepSeek 达成内容合作，回答可溯源至知乎原文](https://www.ithome.com/1/033/522.htm)** — 11 月 27 日，知乎宣布与 DeepSeek 展开内容合作：知乎将通过数据开放平台，向 DeepSeek 提供社区问答、文章、热榜与话题讨论的检索能力，覆盖科技、科学、职场、生活、教育、财经等领域。合作覆盖 DeepSeek 网页端与移动端；当相关知乎内容被用于回答时，用户可在参考资料中看到知乎来源标识、标题、摘要和创作者信息，并可跳转原文。 _(IT之家)_
+
 ### 2026-11-28
 
 - **[OpenAI 在加州联邦法院反诉苹果，指控其窃取商业秘密并施压硬件供应商](https://www.reuters.com/5f374b32b07b/technology/openai-countersues-apple-stealing-trade-secrets-ft-reports-2026-11-27/)** — 11 月 27 日，OpenAI 在加州联邦法院提起反诉，指控苹果窃取其商业秘密，并劝阻硬件供应商参与 OpenAI 未来设备的合作；此事发生在苹果今年 7 月起诉 OpenAI 及前苹果员工 Tang Tan、Chang Liu，指控其盗用苹果商业秘密以助力消费级硬件业务之后。OpenAI 称，苹果重新聘用了一名曾在 OpenAI 工作六个月、接触过新设备信息与未来硬件路线图的前雇员，并据此获取了机密信息；苹果否认利用该员工获取 OpenAI 机密，也否认试图抑制 AI 设备制造领域的竞争，并表示 OpenAI 的反诉是在转移对其原起诉的注意力。 _(Reuters)_
@@ -91,14 +100,6 @@ Projects, product experiments, and contributions to more reliable AI workflows.
 - **[METR 发布 2026 年四季能力更新：前沿模型 50% 时间跨度约 40 小时](https://metr.org/blog/2026-11-20-q4-2026-capability-update/)** — 11 月 20 日公布对公开模型（截至 GPT-6 Astra 与 Opus 5.5）的评测。在合并的 TH1.1 与 TH2 任务集上，50% 时间跨度约每 3.6 个月翻倍；GPT-6 Astra 为 40 小时（95% 置信区间 13–2645 小时），Opus 5.5 为 39 小时（12–1253 小时）。报告同时指出，在缺少清晰经验反馈的判断类任务上，模型仍弱于人类专家，且对是否会在未来数年出现剧烈的 AI 研发加速仍有较大不确定性。 _(METR)_
 - **[AWS Quick 推出网页版：浏览器中可创建并调度同一套 Agent 与技能](https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-launches-new-web-experience-updated-browser-extension-microsoft-365-add-ins/)** — 11 月 21 日宣布，AWS Quick 网页应用将桌面端体验带到浏览器，可创建、分享并使用与桌面相同的 Agent、技能和连接器；对话、Agent 与文件在网页、桌面和移动端同步，从网页启动或调度的 Agent 在关闭浏览器后仍会继续运行，并可在 Mission Control 查看进度与待确认事项。同时更新了浏览器扩展，以及面向 Word、Excel、PowerPoint 和 Outlook 的 Microsoft 365 加载项。已在美东（弗吉尼亚北部）、美西（俄勒冈）、欧洲（法兰克福、爱尔兰、伦敦）和亚太（悉尼、东京）等区域上线。 _(AWS)_
 - **[Amazon Bedrock Web Search 新增五门语言并支持按国家偏向检索](https://aws.amazon.com/about-aws/whats-new/2026/11/web-search-amazon-bedrock/)** — 11 月 21 日宣布，用于为 Agent 和应用提供带引用的即时网页信息的 Web Search，现已在 Amazon Bedrock AgentCore 与 Amazon Bedrock 上新增西班牙语、法语、德语、意大利语和日语，以及非美国英语支持，结果可来自当地语言来源。同时新增可选的国家字段，传入 ISO 3166-1 alpha-2 代码（如 JP、DE）即可偏向特定国家的来源。现有客户自动获得新语言能力、无需改代码，各语言定价相同；查询在调用区域处理。 _(AWS)_
-
-### 2026-11-21
-
-- **[Google 在 Mac 版 Gemini 应用推出 Computer Use，可代为操作桌面应用和网页](https://blog.google/innovation-and-ai/products/gemini-app/computer-use-mac/)** — 11 月 19 日宣布，Mac 版 Gemini 应用新增 Computer Use：用户描述任务后，Gemini 可在独立后台窗口中点击、输入、浏览菜单并填写表单，完成跨本地文件、桌面应用和网页的多步操作，主屏幕与光标不受占用；用户可选择应用权限、观看实时预览，并在关键操作前批准。即日起以英语向美国的 Google AI Plus / Pro / Ultra 个人用户推出，需搭载 Apple Silicon 且运行 macOS Sequoia 15.0 或更高版本。 _(Google)_
-- **[Gemini API 预览上线 Tool Retrieval：按需加载工具参数模式](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/)** — 11 月 19 日宣布，Tool Retrieval 已在 Gemini Interactions API 中以预览形式推出。当 Agent 连接数十甚至上百个工具时，不必在每次请求中发送完整参数 schema，而是将工具库待命、仅在当前任务需要时加载，以降低输入 token 与延迟，并在候选工具增多时保持选择准确率。启用方式为在请求中加入 `tool_search` 工具，并对暂缓加载的工具设置 `defer_loading: true`；模型仍能看到这些工具的名称与描述，需要时由 API 在同一次请求中加载完整 schema 并完成调用。该能力对 Gemini 3.6 及之后的模型（含 Gemini 4 全系列）在 Interactions API 中可用，无单独收费。 _(Google)_
-- **[Anthropic 宣布 IPO 与同步私募交割完成，合计募集约 1195 亿美元](https://www.anthropic.com/news/ipo-close)** — 11 月 20 日宣布，Anthropic, PBC 已完成首次公开发行交割：共发行 11.27 亿股 Class A 普通股，定价每股 83.00 美元，含承销商全额行使的 1.47 亿股超额配股权；其中公司出售 1,103,351,354 股，股东出售 23,648,646 股。IPO 总募集资金约 935 亿美元（公司获得约 916 亿美元，未获得股东售股所得）。股票已于 11 月 19 日在纳斯达克全球精选市场以代码 ANT 上市。同期向 AMD、Broadcom、Google、Micron、Microsoft、NVIDIA 和 TSMC Partners 私募出售 313,253,007 股 Class N 普通股，金额约 260 亿美元；IPO（含股东售股）与私募合计总募集资金约 1195 亿美元（扣除承销折扣与发行费用前）。 _(Anthropic)_
-- **[OpenAI 发布 MedChemBench：评估模型在药物化学推理中的表现](https://openai.com/index/introducing-medchembench/)** — 11 月 20 日推出包含 99 道题的评测基准 MedChemBench，考察模型能否结合分子结构与实验证据解释结果、比较化合物并预测性质。题目来自 117 篇论文和专利，覆盖 761 种不同分子结构。在 xhigh 推理档位上，GPT-6.2 Astra 获得 84.5% 的可得分数，高于 GPT-6 Astra 的 83.3%、GPT-6.1 Sol 的 82.0% 和 GPT-5.6 Sol 的 58.2%。官方同时指出，该评测基于历史证据而非真实药物发现，不能证明模型能发现新药或改善实验室决策。 _(OpenAI)_
-- **[AWS DevOps Agent 扩展聊天能力：支持 MCP 客户端与 Slack、Teams](https://aws.amazon.com/about-aws/whats-new/2026/11/devops-agent-new-chat-capabilities/)** — 11 月 20 日宣布，AWS DevOps Agent 的聊天能力现已扩展到 Kiro、Claude Code 等 MCP 客户端，以及 Slack 和 Microsoft Teams。借助 MCP，Agent 可按指令调用 GitHub、GitLab、Azure DevOps、ServiceNow 和 PagerDuty 等工具，直接在常用聊天界面完成工作流自动化。此次还支持按事故自动创建 Slack 代码频道、在 Teams 中双向聊天，并为 Agent 提供可执行脚本和访问网络的计算沙箱；用户可在所有支持的平台上重命名和归档聊天。 _(AWS)_
 
 ---
 
