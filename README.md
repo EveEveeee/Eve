@@ -48,6 +48,12 @@ Projects, product experiments, and contributions to more reliable AI workflows.
 
 每日精选 AI 产品 / 模型 / Agent 动态（自动更新）。
 
+### 2026-11-30
+
+- **[Amazon WorkSpaces 预览人机同桌 Agent：首次登录即可在受管云桌面中协作](https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-workspaces-agentic-preview/)** — 11 月 29 日，AWS 宣布 Amazon WorkSpaces 推出智能体能力预览：每个用户的 WorkSpace 内预置一名按角色配置、受组织策略约束的 AI Agent，可通过聊天、终端或完整桌面与用户协作，无需另行安装 AI 工具。管理员可在控制台为各角色指定可用的 Amazon Bedrock 模型、连接 GitHub 与 Asana 等已批准工具，并发布可复用的技能与工作流；Agent 在用户 WorkSpace 的沙箱中运行，模型调用走客户自有 AWS 账户中的 Bedrock，凭证不存放在 WorkSpace 上，用量日志可送达 CloudWatch、S3 或 Data Firehose。该预览在美国东部（俄亥俄）区域提供，预览期不另收费，客户仍按 WorkSpaces 与 Bedrock 标准费用计费。 _(AWS)_
+- **[Stripe：黑色星期五成为迄今 AI 购物代理最忙的一天，交易额较此前峰值高 36%](https://x.com/ernietedeschi/status/2126761033972727947)** — 11 月 28 日，Stripe 首席经济学家 Ernie Tedeschi 根据 Link 的代理交易数据（其为 Stripe 全部代理交易的一部分）更新称，11 月 27 日黑色星期五是迄今代理商务最繁忙的一天：交易额较此前单日峰值（11 月 25 日）高出 36%，交易笔数高出 32%；与前一个周五（11 月 20 日）相比，代理支出增长 95%、购买次数增长 71%、使用代理的购物者人数增长 49%，其中三分之一的人是首次通过代理购物。零售占黑色星期五代理支出的最大份额，约为 10 月平均水平的两倍，单笔交易从不足 1 美元到逾 1 万美元不等。 _(Stripe)_
+- **[腾讯宣布 11 月 30 日发布 AI 原生语音助手 Chatterfly](https://www.ithome.com/1/034/109.htm)** — 11 月 29 日，腾讯宣布将于 11 月 30 日 10:00 发布 AI 原生语音助手 Chatterfly，主打“能动口绝不动手”。官网介绍，Chatterfly 不仅能将语音转为文字，还能理解上下文、识别不同意图与场景，并听懂用户需求、帮助执行任务；官方称在轻声、嘈杂及弱网环境下也可识别。据 IT之家报道，该产品今年 9 月已开启输入法内测，支持 macOS 和 Windows，随后发布了 Android 版；官网目前展示 Android 与 iOS 入口，鸿蒙版本标明即将发布。 _(腾讯 / IT之家)_
+
 ### 2026-11-29
 
 - **[腾讯混元发布 Hy3D 3.6：面向专业创作优化高模几何与 PBR 贴图](https://tech.cnr.cn/techgd/20261127/t20261127_527885591.shtml)** — 11 月 27 日，腾讯混元发布 3D 生成模型 Hy3D 3.6。与通过写代码、组合图元来建模的通用语言模型不同，它作为原生 3D 模型在训练阶段直接学习几何、纹理与材质分布，官方称重点提升了高模表面平整度、部件结构清晰度以及 PBR 材质贴图质量，更适合角色、生物、服装和复杂道具。该模型已上线腾讯云 Token Hub 提供 API，并接入腾讯 AI 创意智能体 Miora、游戏资产生成平台 LAP 与影视平台 WorkRally；官方产品页显示最高可生成约 200 万面的水密网格，纹理贴图最高支持 8K。 _(腾讯混元 / 央广网)_
@@ -92,14 +98,6 @@ Projects, product experiments, and contributions to more reliable AI workflows.
 - **[AWS Quick 支持以插件一次性打包 Agent、技能、连接器与流程](https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-plugins-bundle-agents-skills-connectors-flows/)** — 11 月 21 日宣布，AWS Quick 新增插件（plugins），可将面向特定任务、角色或场景的 Agent、技能、连接器和流程打包，用户一次安装即可获得完成该工作所需的能力。用户可浏览并安装 AWS 官方插件（如日程与会议助手、销售开发插件），目前有 100 多项技能和插件覆盖日常效率、财务营销法务等岗位及常用商务应用；也可在对话中描述工作内容，让 Quick 组装自定义插件并分享给团队。该能力已在所有提供 AWS Quick 的区域上线。 _(AWS)_
 - **[Google 向印度理工学院卡拉格普尔分校提供 500 万美元，用于 AI 研究与人才培养](https://blog.google/intl/en-in/company-news/supporting-ai-research-and-talent-development-with-iit-kharagpur/)** — 11 月 21 日，Google 印度团队宣布向 IIT Kharagpur 提供 500 万美元资金，支持其推进高级 AI 研究并培养科学与技术人才。资金将用于三个方向：面向印度语言、材料科学、农业和教育科技等实际问题的 AI 研究；面向学生、教师和师资的 AI 培训与课程建设；以及提升校园 AI 框架与工具能力。 _(Google)_
 - **[联合国常规武器公约会议未能就自主武器达成具有法律约束力的谈判授权](https://www.theguardian.com/technology/2026/nov/21/international-talks-control-ai-autonomous-weapons-collapse)** — 11 月 21 日，《卫报》报道，在日内瓦举行的联合国《特定常规武器公约》（CCW）会议经过通宵谈判，未能就制定具有法律约束力的自主武器国际条约达成谈判授权。由于该论坛需 128 个缔约方协商一致，会议最终通过较弱授权，要求各国“以协商一致方式拟订”一项可能不具法律义务的文书；报道称俄罗斯以拖延策略带头反对，美国等一些投入 AI 作战的军事大国也不愿承诺有约束力的议定书。 _(The Guardian)_
-
-### 2026-11-22
-
-- **[Lean 与 Mathlib 社区确认 Alpöge 的黎曼猜想 Lean 形式化证明正确](https://leanprover-community.github.io/blog/posts/riemann-hypothesis/)** — 11 月 21 日，Lean 与 Mathlib 社区发表联合声明（获 Lean FRO 与 Mathlib Initiative 背书）：对 Levent Alpöge 于 11 月 20 日发布、约 1700 万行的黎曼猜想 Lean 证明库有充分信心，认定其正确。社区已核验该库可正确编译、所证定理与 Mathlib 中的 RiemannHypothesis 陈述一致，并由 Lean 官方内核及多个独立证明检查器验证导出证明有效。Alpöge 此前表示该证明在 Claude 协助下完成，可读性写作成稿仍待后续。 _(Lean / Mathlib Community)_
-- **[OpenAI 公布对抗性蒸馏防护：GPT-6.2 受保护推理提取成功率降至 0.2%](https://openai.com/index/combatting-adversarial-distillation/)** — 11 月 20 日发布，介绍如何检测并阻断未经授权的对抗性蒸馏，并加强对受保护推理（思维链）的防护。在内部自适应红队评估中，从更早一次请求中恢复受保护推理的平均攻击成功率，从 GPT-6 Astra 原有防护下的 54.0%，降至 GPT-6.2 Astra 更新防护后的 0.2%。OpenAI 称新防护将推理与对话前缀绑定，并结合对抗测试、模型训练、分类器与 API 层保护。 _(OpenAI)_
-- **[METR 发布 2026 年四季能力更新：前沿模型 50% 时间跨度约 40 小时](https://metr.org/blog/2026-11-20-q4-2026-capability-update/)** — 11 月 20 日公布对公开模型（截至 GPT-6 Astra 与 Opus 5.5）的评测。在合并的 TH1.1 与 TH2 任务集上，50% 时间跨度约每 3.6 个月翻倍；GPT-6 Astra 为 40 小时（95% 置信区间 13–2645 小时），Opus 5.5 为 39 小时（12–1253 小时）。报告同时指出，在缺少清晰经验反馈的判断类任务上，模型仍弱于人类专家，且对是否会在未来数年出现剧烈的 AI 研发加速仍有较大不确定性。 _(METR)_
-- **[AWS Quick 推出网页版：浏览器中可创建并调度同一套 Agent 与技能](https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-launches-new-web-experience-updated-browser-extension-microsoft-365-add-ins/)** — 11 月 21 日宣布，AWS Quick 网页应用将桌面端体验带到浏览器，可创建、分享并使用与桌面相同的 Agent、技能和连接器；对话、Agent 与文件在网页、桌面和移动端同步，从网页启动或调度的 Agent 在关闭浏览器后仍会继续运行，并可在 Mission Control 查看进度与待确认事项。同时更新了浏览器扩展，以及面向 Word、Excel、PowerPoint 和 Outlook 的 Microsoft 365 加载项。已在美东（弗吉尼亚北部）、美西（俄勒冈）、欧洲（法兰克福、爱尔兰、伦敦）和亚太（悉尼、东京）等区域上线。 _(AWS)_
-- **[Amazon Bedrock Web Search 新增五门语言并支持按国家偏向检索](https://aws.amazon.com/about-aws/whats-new/2026/11/web-search-amazon-bedrock/)** — 11 月 21 日宣布，用于为 Agent 和应用提供带引用的即时网页信息的 Web Search，现已在 Amazon Bedrock AgentCore 与 Amazon Bedrock 上新增西班牙语、法语、德语、意大利语和日语，以及非美国英语支持，结果可来自当地语言来源。同时新增可选的国家字段，传入 ISO 3166-1 alpha-2 代码（如 JP、DE）即可偏向特定国家的来源。现有客户自动获得新语言能力、无需改代码，各语言定价相同；查询在调用区域处理。 _(AWS)_
 
 ---
 
