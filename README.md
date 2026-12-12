@@ -48,6 +48,14 @@ Projects, product experiments, and contributions to more reliable AI workflows.
 
 每日精选 AI 产品 / 模型 / Agent 动态（自动更新）。
 
+### 2026-12-12
+
+- **[OpenAI 发布旗舰模型 GPT-6.3 Astra，首次原生理解音频与视频](https://openai.com/index/introducing-gpt-6-3-astra/)** — 12 月 11 日，OpenAI 发布旗舰模型 GPT-6.3 Astra，面向编码、视觉设计和专业工作，并首次可直接感知动态画面与声音。该模型开始在 ChatGPT、Codex 和 API（`gpt-6.3-astra`）向 Plus、Pro、Business、Edu 与 Enterprise 用户推出；Plus、Pro 和 Business 用户的用量相较 GPT-6.2 Astra 提升至 3 倍，API 价格维持每百万 token 输入 8 美元、缓存输入 0.40 美元、输出 40 美元。 _(OpenAI)_
+- **[Anthropic 更新对齐与自动化 AI 研发风险评估，并将下一款前沿模型的预训练推迟到 1 月](https://www.anthropic.com/news/risk-report-updates)** — 12 月 10 日，Anthropic 更新 8 月风险报告中的两项评估：灾难性错位风险仍为“低”，但较 8 月有所上升；自动化 AI 研发风险由“低”调整为“不确定”。公司表示这次更新并非基于内部事故，并因要加强模型权重安全与对齐质量，将下一款前沿模型的预训练推迟至 1 月，若进展不满意还会继续推迟。 _(Anthropic)_
+- **[阿里巴巴通义千问发布 Qwen-SVG，用纯代码统一生成图像、动画、文字与声音](https://qwen.ai/blog?id=qwen-svg)** — 12 月 10 日，阿里巴巴通义千问团队发布 Qwen-SVG，把图像、视频、文字和音频都表示为可执行代码。它以 SVG 为基础，用 CodeImage、CodeVideo、CodeLanguage 和 CodeAudio 分别描述不同媒介，并可将多种元素放进同一个 SVG 文件，生成后仍可通过修改代码编辑各个部分。 _(Qwen)_
+- **[Zyphra 开源 ZAYA1.5-8B-Diffusion，同一套权重在一次前向中完成起草与校验](https://www.zyphra.com/our-work/zaya1.5-8b-diffusion)** — 12 月 10 日，Zyphra 以 Apache 2.0 许可证开源自投机扩散语言模型 ZAYA1.5-8B-Diffusion，总参数 88 亿、激活参数 13 亿。同一套权重用掩码扩散起草一块 token，并在同一次前向中做自回归校验，解码速度最高约为自回归生成的 2.1 倍，输出分布保持不变；该模型在 SWE-bench Verified 上得分 61.1%，并提供 vLLM 首日支持。 _(Zyphra)_
+- **[Google 为 SynthID Detector 加入 C2PA 内容凭证检测，并全面开放面向图像的 Verify AI API](https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/)** — 12 月 10 日，Google 宣布 SynthID Detector 在检查图片、视频和音频中的 SynthID 水印之外，也会检查 C2PA Content Credentials，合作方包括 OpenAI、NVIDIA、Kakao、Apple，以及新加入的 HeyGen。同一天，Google Cloud 将面向图像的 Verify AI API 全面开放，把 C2PA 内容凭证与更广泛的 AI 图像检测整合进同一个 API。 _(Google)_
+
 ### 2026-12-11
 
 - **[Anthropic 开放主动式工作智能体 Claude Duet，结束研究预览并取消等候名单](https://claude.com/changelog/claude-duet-out-of-research-preview)** — 12 月 10 日，Anthropic 宣布主动式工作智能体 Claude Duet 结束研究预览、取消等候名单，面向 Pro、Max、Ultra 和 Team 订阅用户在 iOS、Android、Mac 与网页端开放；欧洲经济区、英国和瑞士暂未开放，Team 方案默认于 12 月 17 日启用。Duet 会主动检查已连接的邮箱、日历等工作工具并推进任务，默认由 Claude Opus 5.5 驱动，在云端拥有独立电脑和浏览器，用户离开后仍可继续工作。 _(Anthropic)_
