@@ -48,6 +48,12 @@ Projects, product experiments, and contributions to more reliable AI workflows.
 
 每日精选 AI 产品 / 模型 / Agent 动态（自动更新）。
 
+### 2026-12-13
+
+- **[GitHub Copilot 推出决策模型公开预览，一次调用回答结构化是非、多选与打分问题](https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/)** — 12 月 12 日，GitHub 在 Copilot SDK 和所有客户端以公开预览形式推出决策模型，可在单次调用中回答是非、多选和打分类问题并给出每个答案的概率，适合智能体和自动化流程做分类、路由与评分。开发者可通过 SDK 的 `decisions.ask` 在共享上下文中一次提出最多 32 个问题，也可用 `copilot -p` 的 `--decision` 选项无头调用；所有 Copilot 方案均可使用，但不出现在交互式模型选择器中。 _(GitHub)_
+- **[宇树科技开源机器人技能库 RobotSkills，智能体无需训练即可驱动机器人完成新任务](https://github.com/unitreerobotics/unitree_robotskills)** — 宇树科技开源官方机器人技能库 Unitree RobotSkills，可接入 Codex、Claude Code 等智能体，让 G1-D、R1-D、R1-7a 等机器人完成绘画、下棋、整理桌面等任务，无需采集数据或训练模型，新增任务只需编写一个技能。据 ELiA Robotics 报道，该库 12 月 11 日首发时包含 10 项已在真机上运行的技能，此后仍在持续更新。 _(Unitree Robotics)_
+- **[Cloudflare 以 Apache 2.0 许可证开源 Rust 推理引擎 Infire](https://blog.cloudflare.com/open-sourcing-infire/)** — 12 月 11 日，Cloudflare 将自研的 Rust 大模型推理引擎 Infire 以 Apache 2.0 许可证开源，定位为供他人在其研究基础上继续开发的参考实现，而非生产级推理引擎。Cloudflare 表示目前不计划用 Infire 部署新模型；该引擎提供 OpenAI 兼容的聊天接口和 Python API，需要 NVIDIA GPU 与 CUDA 13.0 及以上版本。 _(Cloudflare)_
+
 ### 2026-12-12
 
 - **[OpenAI 发布旗舰模型 GPT-6.3 Astra，首次原生理解音频与视频](https://openai.com/index/introducing-gpt-6-3-astra/)** — 12 月 11 日，OpenAI 发布旗舰模型 GPT-6.3 Astra，面向编码、视觉设计和专业工作，并首次可直接感知动态画面与声音。该模型开始在 ChatGPT、Codex 和 API（`gpt-6.3-astra`）向 Plus、Pro、Business、Edu 与 Enterprise 用户推出；Plus、Pro 和 Business 用户的用量相较 GPT-6.2 Astra 提升至 3 倍，API 价格维持每百万 token 输入 8 美元、缓存输入 0.40 美元、输出 40 美元。 _(OpenAI)_
