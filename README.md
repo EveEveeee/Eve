@@ -48,6 +48,11 @@ Projects, product experiments, and contributions to more reliable AI workflows.
 
 每日精选 AI 产品 / 模型 / Agent 动态（自动更新）。
 
+### 2026-12-15
+
+- **[OpenAI 推出 Skydive：用语音或文字直接操控 Mac 电脑](https://openai.com/index/meet-skydive)** — 12 月 14 日，OpenAI 在 ChatGPT macOS 桌面应用中推出 Skydive，用户说话或打字即可让它看屏幕、点击、输入并在各应用间操作，官方称速度比 ChatGPT 现有的电脑操作能力快 10 倍以上，并可在屏幕上叠加图示说明正在做什么。首批面向欧洲经济区、英国和瑞士以外的 Pro 用户及全球 Business Premium 用户开放，Windows 版本即将推出。 _(OpenAI)_
+- **[Google 推出全新主动式 Gemini 智能体，在一个持续对话中处理日程、邮件和跑腿任务](https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/)** — 12 月 14 日，Google 在 Gemini 应用新增「Agent」标签页，首批在美国、加拿大、澳大利亚和韩国免费上线，覆盖移动端、网页、macOS 和 Windows。它在一个持续对话中记住上下文，每天早上汇总优先事项、日程冲突和收件箱要点，可整理 Google 日历、起草 Gmail 回复、比价并致电商家；Gemini Live 同步在全球 70 多种语言中加入新的智能体能力。 _(Google)_
+
 ### 2026-12-14
 
 - **[OpenAI 在 GitHub 公开 12 篇 AI 数学手稿，覆盖扩展黎曼猜想、abc 猜想与 Schanuel 猜想](https://www.scientificamerican.com/article/math-war-erupts-as-openai-undercuts-anthropic-proof-claims/)** — 当地时间 12 月 12 日，OpenAI 在其公开数学仓库一次性发布 12 篇研究手稿及配套 Lean 形式化证明材料，称均出自一款尚未公开的内部模型；外部数学家已核验其中一部分，也在另一些证明中发现了错误，OpenAI 表示这些成果尚未经过数学界的独立验证。 _(Scientific American)_
