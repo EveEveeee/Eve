@@ -48,6 +48,13 @@ Projects, product experiments, and contributions to more reliable AI workflows.
 
 每日精选 AI 产品 / 模型 / Agent 动态（自动更新）。
 
+### 2026-12-16
+
+- **[Google 发布决策模型 Gemini Decision 2，毫秒级返回是非、多选与打分概率](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/)** — 12 月 15 日，Google DeepMind 发布 Gemini Decision 2：它不逐字生成文本，而是对文本、图像、音频、视频或 PDF 输入直接返回每个选项的概率，适合分类、路由与评分。官方称其在 Artificial Analysis Decision Index 上以 79 分并列第一（较上一代提升 13 分），端到端延迟降至 120–170 毫秒，价格维持每百万输入 token 0.10 美元、输出不收费，已在 Google AI Studio 上线，并在 Gemini for business 公开预览。 _(Google)_
+- **[英伟达发布首个开放权重决策模型 Nemotron 3.5 Decision](https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/)** — 12 月 15 日，英伟达发布 80 亿参数的开放权重决策模型 Nemotron 3.5 Decision，可从 Hugging Face 获取，并支持用自有数据继续训练以提升速度和准确率，常与 AI 智能体搭配做概率判断，低置信度的决策可交给更大的模型或人工处理。据 TechCrunch 报道，决策模型今年因初创公司 TypeSafe AI 的 Jev 走红，亚马逊、微软、Google、Cloudflare 和 Perplexity 也已推出同类产品。 _(TechCrunch)_
+- **[商汤发布日日新 SenseNova 6.9 Flash，打通三维场景构建与代码生成视频](https://finance.sina.com.cn/jjxw/2026-12-15/doc-inkefhin7386284.shtml)** — 12 月 15 日，商汤科技发布 SenseNova 6.9 Flash，可协同 Blender 根据创意描述构建三维场景，并支持通过代码生成视频（Code2Video）。商汤称其在 DeepSWE、AutomationBench 等评测中领先 1T 参数以内的模型，数据分析、办公和复杂工作流处理比肩 3T 参数旗舰模型；已接入 Seko、小浣熊等产品，API 定价为每百万 token 输入 1 元、输出 4 元。 _(新浪科技)_
+- **[Google DeepMind 推出音乐模型 Lyria 4，可先规划整首歌并局部修改](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/)** — 12 月 15 日，Google DeepMind 发布 Lyria 4：生成前先规划歌曲结构，可围绕用户自己的录音创作，并能只改某一段落或某件乐器而保留其余部分。它可生成约 45 秒到 5 分钟的 48 kHz 立体声歌曲，同时给出歌曲结构与歌词，即日起在 Google Flow Music、Gemini API 和 Google AI Studio 等渠道推出。 _(Google)_
+
 ### 2026-12-15
 
 - **[OpenAI 推出 Skydive：用语音或文字直接操控 Mac 电脑](https://openai.com/index/meet-skydive)** — 12 月 14 日，OpenAI 在 ChatGPT macOS 桌面应用中推出 Skydive，用户说话或打字即可让它看屏幕、点击、输入并在各应用间操作，官方称速度比 ChatGPT 现有的电脑操作能力快 10 倍以上，并可在屏幕上叠加图示说明正在做什么。首批面向欧洲经济区、英国和瑞士以外的 Pro 用户及全球 Business Premium 用户开放，Windows 版本即将推出。 _(OpenAI)_
