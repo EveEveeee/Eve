@@ -48,6 +48,10 @@ Projects, product experiments, and contributions to more reliable AI workflows.
 
 每日精选 AI 产品 / 模型 / Agent 动态（自动更新）。
 
+### 2026-12-18
+
+- **[Mistral 发布两款开放权重模型 Mistral Nano 与 Flash 5，强化长序列与 Agent 能力](https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/)** — 12 月 17 日，法国 AI 公司 Mistral 发布与英伟达合作从零预训练的两款开放权重模型 Mistral Nano 与 Mistral Flash 5（422B 参数），重点优化注意力机制以适配长序列与 Agent 任务。官方称 Nano 体积约为标准前沿模型的十分之一、表现媲美 Claude Haiku 5.5，适合文档分析等高频大 token 场景；Flash 5 表现与 DeepSeek V4.1 Flash 相当，在 Artificial Analysis 评测中超越 Amazon Ergo，主打金融、智能体工程与网络防御。 _(TechCrunch)_
+
 ### 2026-12-16
 
 - **[Google 发布决策模型 Gemini Decision 2，毫秒级返回是非、多选与打分概率](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/)** — 12 月 15 日，Google DeepMind 发布 Gemini Decision 2：它不逐字生成文本，而是对文本、图像、音频、视频或 PDF 输入直接返回每个选项的概率，适合分类、路由与评分。官方称其在 Artificial Analysis Decision Index 上以 79 分并列第一（较上一代提升 13 分），端到端延迟降至 120–170 毫秒，价格维持每百万输入 token 0.10 美元、输出不收费，已在 Google AI Studio 上线，并在 Gemini for business 公开预览。 _(Google)_
@@ -82,14 +86,6 @@ Projects, product experiments, and contributions to more reliable AI workflows.
 - **[阿里巴巴通义千问发布 Qwen-SVG，用纯代码统一生成图像、动画、文字与声音](https://qwen.ai/blog?id=qwen-svg)** — 12 月 10 日，阿里巴巴通义千问团队发布 Qwen-SVG，把图像、视频、文字和音频都表示为可执行代码。它以 SVG 为基础，用 CodeImage、CodeVideo、CodeLanguage 和 CodeAudio 分别描述不同媒介，并可将多种元素放进同一个 SVG 文件，生成后仍可通过修改代码编辑各个部分。 _(Qwen)_
 - **[Zyphra 开源 ZAYA1.5-8B-Diffusion，同一套权重在一次前向中完成起草与校验](https://www.zyphra.com/our-work/zaya1.5-8b-diffusion)** — 12 月 10 日，Zyphra 以 Apache 2.0 许可证开源自投机扩散语言模型 ZAYA1.5-8B-Diffusion，总参数 88 亿、激活参数 13 亿。同一套权重用掩码扩散起草一块 token，并在同一次前向中做自回归校验，解码速度最高约为自回归生成的 2.1 倍，输出分布保持不变；该模型在 SWE-bench Verified 上得分 61.1%，并提供 vLLM 首日支持。 _(Zyphra)_
 - **[Google 为 SynthID Detector 加入 C2PA 内容凭证检测，并全面开放面向图像的 Verify AI API](https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/)** — 12 月 10 日，Google 宣布 SynthID Detector 在检查图片、视频和音频中的 SynthID 水印之外，也会检查 C2PA Content Credentials，合作方包括 OpenAI、NVIDIA、Kakao、Apple，以及新加入的 HeyGen。同一天，Google Cloud 将面向图像的 Verify AI API 全面开放，把 C2PA 内容凭证与更广泛的 AI 图像检测整合进同一个 API。 _(Google)_
-
-### 2026-12-11
-
-- **[Anthropic 开放主动式工作智能体 Claude Duet，结束研究预览并取消等候名单](https://claude.com/changelog/claude-duet-out-of-research-preview)** — 12 月 10 日，Anthropic 宣布主动式工作智能体 Claude Duet 结束研究预览、取消等候名单，面向 Pro、Max、Ultra 和 Team 订阅用户在 iOS、Android、Mac 与网页端开放；欧洲经济区、英国和瑞士暂未开放，Team 方案默认于 12 月 17 日启用。Duet 会主动检查已连接的邮箱、日历等工作工具并推进任务，默认由 Claude Opus 5.5 驱动，在云端拥有独立电脑和浏览器，用户离开后仍可继续工作。 _(Anthropic)_
-- **[Google 发布 Gemini Transcribe 1 与 Transcribe Live 1，提升实时与长音频转写准确率](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/)** — 12 月 10 日，Google 发布两款语音转文字模型：Gemini Transcribe Live 1 面向实时流式语音智能体和嘈杂电话场景，支持 88 种语言；Gemini Transcribe 1 可处理最长 8 小时的预录音频，提供词级时间戳，并在 15 分钟以内的录音中识别最多 8 位说话人。两款模型均可添加最多 1000 个自定义术语，开发者可在 Google AI Studio 和 Gemini API 使用，相关能力也将陆续进入 Gemini 应用和 YouTube。 _(Google)_
-- **[Google 向全球企业开放 Gemini 代理，管理员可选用 Anthropic Claude，OpenAI 模型下周进入预览](https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/)** — 12 月 9 日，Google 宣布 Gemini 代理向全球各规模企业开放，可在 Google Workspace 中直接使用，并连接 Microsoft 365、Salesforce、Slack 等工具，在云端持续执行多步骤任务。Google 同时推出可承担重复性协作工作的专业代理 minis；管理员可在同一安全边界内启用 Anthropic Claude Opus 5.5 与 Claude Sonnet 5.5，OpenAI 模型将于下周以预览形式接入。 _(Google)_
-- **[Google AI Ultra 订阅可在 OpenCode、OpenClaw 等第三方编程工具中调用 Gemini 4](https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/)** — 12 月 9 日，Google 启动试点，个人 Google AI Ultra 订阅用户可在 Amp、Vercel 的 fx、Hermes Agent、omp、OpenClaw、OpenCode 和 Pi 中直接调用 Gemini 4 等模型，试点持续至 2027 年 1 月 9 日。这些第三方应用共享一份独立月度额度，不影响 Gemini 应用、AI Studio 和 Antigravity 的现有用量，试点不额外收费。 _(Google)_
-- **[英国上诉法院驳回 Getty Images 对 Stability AI 的上诉，认定模型权重不属于有形“物品”](https://www.finnegan.com/en/insights/blogs/european-ip-blog/getty-images-v-stability-ai-uk-court-of-appeal-dismisses-secondary-copyright-infringement-appeal.html)** — 12 月 10 日，英国上诉法院一致驳回 Getty Images 在 Getty Images v Stability AI 案中的上诉，维持此前高等法院对其二次侵权主张的结论。法院认为，《1988 年版权、外观设计和专利法》第 22、23 条中的“物品”须为有形物，以电子方式传输给英国用户的模型权重属于无形信息；法院同时强调判决取决于本案事实与诉请，不同事实可能得出不同结果。 _(Finnegan)_
 
 ---
 
