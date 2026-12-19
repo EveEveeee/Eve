@@ -48,6 +48,13 @@ Projects, product experiments, and contributions to more reliable AI workflows.
 
 每日精选 AI 产品 / 模型 / Agent 动态（自动更新）。
 
+### 2026-12-19
+
+- **[Google 发布高效模型 Gemini Helium，输出 token 减少超 40%](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/)** — 12 月 18 日，Google DeepMind 发布面向高吞吐工作流、并行子智能体与日常复杂任务的新模型 Gemini Helium；在默认思考档位下即可达到 Gemini Hydrogen 的最高智能得分，同时输出 token 减少超 40%，实时编程成本最高降低 30%，即日起在 Gemini API、Google AI Studio、Gemini 应用和 Google Search 上线。 _(Google)_
+- **[OpenAI 发布 GPT-Live-1.2，将全双工语音扩展至原生实时视频](https://openai.com/index/introducing-gpt-live-1-2/)** — 12 月 18 日，OpenAI 推出原生支持全双工视频的新一代语音模型 GPT-Live-1.2，可同时听、说与看，支持 iOS 与 Android 端实时摄像头和屏幕共享；现已成为 ChatGPT Plus/Pro/Business/Enterprise 用户的默认语音模型，同步支持 Codex 语音并开放 OpenAI API 调用，同时为 Free 与 Go 用户提供 GPT-Live-1.2 Quip。 _(OpenAI)_
+- **[Meta 发布 300 亿参数本地多模态智能体模型 Muse Glimmer 1.5](https://research.meta.ai/blog/muse-glimmer-1-5)** — 12 月 18 日，Meta 发布 30B 稠密原生多模态模型 Muse Glimmer 1.5，支持图像与视频输入以及可调推理档位，可在单张消费级 GPU 的 Mac 或 PC 上本地运行并实现强智能体与编程表现；权重已上线 dev.meta.ai 与 Hugging Face，同步开源本地推理包 muse-inference，支持 llama.cpp、vLLM 与 SGLang 等运行时。 _(Meta AI)_
+- **[Thinking Machines Lab 开放实时多模态模型 Inkling Interaction 限量预览](https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/)** — 12 月 17 日，Mira Murati 创立的 Thinking Machines Lab 面向美国用户推出实时语音、视频与屏幕共享模型 Inkling Interaction 的免费网页预览；该模型可全双工持续运行、按上下文决定何时插话或保持沉默，并在对话同时将复杂任务委派给后台智能体处理。 _(TechCrunch)_
+
 ### 2026-12-18
 
 - **[Mistral 发布两款开放权重模型 Mistral Nano 与 Flash 5，强化长序列与 Agent 能力](https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/)** — 12 月 17 日，法国 AI 公司 Mistral 发布与英伟达合作从零预训练的两款开放权重模型 Mistral Nano 与 Mistral Flash 5（422B 参数），重点优化注意力机制以适配长序列与 Agent 任务。官方称 Nano 体积约为标准前沿模型的十分之一、表现媲美 Claude Haiku 5.5，适合文档分析等高频大 token 场景；Flash 5 表现与 DeepSeek V4.1 Flash 相当，在 Artificial Analysis 评测中超越 Amazon Ergo，主打金融、智能体工程与网络防御。 _(TechCrunch)_
@@ -78,14 +85,6 @@ Projects, product experiments, and contributions to more reliable AI workflows.
 - **[GitHub Copilot 推出决策模型公开预览，一次调用回答结构化是非、多选与打分问题](https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/)** — 12 月 12 日，GitHub 在 Copilot SDK 和所有客户端以公开预览形式推出决策模型，可在单次调用中回答是非、多选和打分类问题并给出每个答案的概率，适合智能体和自动化流程做分类、路由与评分。开发者可通过 SDK 的 `decisions.ask` 在共享上下文中一次提出最多 32 个问题，也可用 `copilot -p` 的 `--decision` 选项无头调用；所有 Copilot 方案均可使用，但不出现在交互式模型选择器中。 _(GitHub)_
 - **[宇树科技开源机器人技能库 RobotSkills，智能体无需训练即可驱动机器人完成新任务](https://github.com/unitreerobotics/unitree_robotskills)** — 宇树科技开源官方机器人技能库 Unitree RobotSkills，可接入 Codex、Claude Code 等智能体，让 G1-D、R1-D、R1-7a 等机器人完成绘画、下棋、整理桌面等任务，无需采集数据或训练模型，新增任务只需编写一个技能。据 ELiA Robotics 报道，该库 12 月 11 日首发时包含 10 项已在真机上运行的技能，此后仍在持续更新。 _(Unitree Robotics)_
 - **[Cloudflare 以 Apache 2.0 许可证开源 Rust 推理引擎 Infire](https://blog.cloudflare.com/open-sourcing-infire/)** — 12 月 11 日，Cloudflare 将自研的 Rust 大模型推理引擎 Infire 以 Apache 2.0 许可证开源，定位为供他人在其研究基础上继续开发的参考实现，而非生产级推理引擎。Cloudflare 表示目前不计划用 Infire 部署新模型；该引擎提供 OpenAI 兼容的聊天接口和 Python API，需要 NVIDIA GPU 与 CUDA 13.0 及以上版本。 _(Cloudflare)_
-
-### 2026-12-12
-
-- **[OpenAI 发布旗舰模型 GPT-6.3 Astra，首次原生理解音频与视频](https://openai.com/index/introducing-gpt-6-3-astra/)** — 12 月 11 日，OpenAI 发布旗舰模型 GPT-6.3 Astra，面向编码、视觉设计和专业工作，并首次可直接感知动态画面与声音。该模型开始在 ChatGPT、Codex 和 API（`gpt-6.3-astra`）向 Plus、Pro、Business、Edu 与 Enterprise 用户推出；Plus、Pro 和 Business 用户的用量相较 GPT-6.2 Astra 提升至 3 倍，API 价格维持每百万 token 输入 8 美元、缓存输入 0.40 美元、输出 40 美元。 _(OpenAI)_
-- **[Anthropic 更新对齐与自动化 AI 研发风险评估，并将下一款前沿模型的预训练推迟到 1 月](https://www.anthropic.com/news/risk-report-updates)** — 12 月 10 日，Anthropic 更新 8 月风险报告中的两项评估：灾难性错位风险仍为“低”，但较 8 月有所上升；自动化 AI 研发风险由“低”调整为“不确定”。公司表示这次更新并非基于内部事故，并因要加强模型权重安全与对齐质量，将下一款前沿模型的预训练推迟至 1 月，若进展不满意还会继续推迟。 _(Anthropic)_
-- **[阿里巴巴通义千问发布 Qwen-SVG，用纯代码统一生成图像、动画、文字与声音](https://qwen.ai/blog?id=qwen-svg)** — 12 月 10 日，阿里巴巴通义千问团队发布 Qwen-SVG，把图像、视频、文字和音频都表示为可执行代码。它以 SVG 为基础，用 CodeImage、CodeVideo、CodeLanguage 和 CodeAudio 分别描述不同媒介，并可将多种元素放进同一个 SVG 文件，生成后仍可通过修改代码编辑各个部分。 _(Qwen)_
-- **[Zyphra 开源 ZAYA1.5-8B-Diffusion，同一套权重在一次前向中完成起草与校验](https://www.zyphra.com/our-work/zaya1.5-8b-diffusion)** — 12 月 10 日，Zyphra 以 Apache 2.0 许可证开源自投机扩散语言模型 ZAYA1.5-8B-Diffusion，总参数 88 亿、激活参数 13 亿。同一套权重用掩码扩散起草一块 token，并在同一次前向中做自回归校验，解码速度最高约为自回归生成的 2.1 倍，输出分布保持不变；该模型在 SWE-bench Verified 上得分 61.1%，并提供 vLLM 首日支持。 _(Zyphra)_
-- **[Google 为 SynthID Detector 加入 C2PA 内容凭证检测，并全面开放面向图像的 Verify AI API](https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/)** — 12 月 10 日，Google 宣布 SynthID Detector 在检查图片、视频和音频中的 SynthID 水印之外，也会检查 C2PA Content Credentials，合作方包括 OpenAI、NVIDIA、Kakao、Apple，以及新加入的 HeyGen。同一天，Google Cloud 将面向图像的 Verify AI API 全面开放，把 C2PA 内容凭证与更广泛的 AI 图像检测整合进同一个 API。 _(Google)_
 
 ---
 
