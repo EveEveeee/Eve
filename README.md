@@ -48,6 +48,15 @@ Projects, product experiments, and contributions to more reliable AI workflows.
 
 每日精选 AI 产品 / 模型 / Agent 动态（自动更新）。
 
+### 2026-12-20
+
+- **[Anthropic 扩大 AI 研发安全限制，下一代 Opus 将屏蔽大模型预训练研究](https://www.anthropic.com/news/expanding-safeguards-ai-research)** — 12 月 18 日，Anthropic 联合创始人兼负责任扩展官 Sam McCandlish 宣布，从下一代 Opus 模型起将屏蔽大语言模型预训练阶段的相关研究，并对自 Claude Fable 5.2 以来的公开发布模型调整训练方式以放缓其在 LLM 研发上的能力跃升；金融模型、推荐系统与反欺诈等非 LLM 研发不受影响，被拦截任务仍可切换回早期 Claude 模型继续。 _(Anthropic)_
+- **[英伟达开源编程智能体模型 Nemotron-Labs Cascade-3，30B MoE 仅激活 3B 参数](https://research.nvidia.com/labs/nemotron/nemotron-cascade-3/)** — 12 月 18 日，英伟达发布开放权重混合专家模型 Nemotron-Labs Cascade-3（总参数 30B、每 token 激活 3B），采用 Cascade RL 与多领域在线策略蒸馏（MOPD）训练；团队构建了近 100 万个环境与任务，覆盖软件工程、终端操作、前端开发、网络安全与 3D 创作等智能体编程场景，权重已在 Hugging Face 开放。 _(NVIDIA)_
+- **[Prime Intellect 开源 284B 递归语言模型 INTELLECT-4，面向长程智能体任务](https://www.primeintellect.ai/blog/intellect-4)** — 12 月 18 日，Prime Intellect 发布基于 DeepSeek-V4-Flash 基座完成后训练的开放权重 MoE 模型 INTELLECT-4（总参数 284B、激活 13B、1M 上下文），原生训练为递归语言模型（RLM）并与 Prime Agent 协同设计；支持在持久 Python 内核中编写代码调用工具、向子智能体委派任务及自主压缩上下文，权重与训练框架已同步开源。 _(Prime Intellect)_
+- **[Roblox 收购 AI 创企 Customuse 与 Flowstate，补齐 3D 资产生成与视频评测链路](https://about.roblox.com/newsroom/2026/12/roblox-expands-ai-capabilities-through-acquisition-of-customuse-and-flowstate)** — 12 月 18 日，Roblox 宣布收购 3D AI 资产创作平台 Customuse 与视频智能评测层 Flowstate；Customuse 将把提示词生成与修改 3D 资产的工作流接入 Studio 和 Build（同时服务创作者与其智能体），Flowstate 则用于为生成工具提供视频理解与质量校验，目前 Roblox 头部百款游戏中已有超 80% 的创作者使用 AI 工具。 _(Roblox)_
+- **[Google DeepMind 可解释性团队负责人 Neel Nanda 离职，呼吁放缓脚步防范“AI 切尔诺贝利”](https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown)** — 12 月 18 日，据《卫报》报道，Google DeepMind 机制可解释性团队负责人 Neel Nanda 宣布辞职，警告当前 AI 行业推进过快、正面临失去监控模型内部运行能力的风险，甚至可能引发类似“AI 切尔诺贝利”的重大安全事件，并呼吁行业放慢节奏。 _(The Guardian)_
+- **[EFF 呼吁 Google 允许所有用户关闭搜索中的 AI 功能，并推出去 AI 概览浏览器插件](https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/)** — 12 月 18 日，在 Google 与美国联邦贸易委员会（FTC）达成 10 亿美元和解并同意允许学校关闭搜索 AI 功能后，数字权利组织电子前沿基金会（EFF）公开要求 Google 向所有普通用户开放同等关闭选项，并同步发布一款可从 Google 搜索结果中移除 AI 概览（AI Overviews）的浏览器扩展。 _(TechCrunch)_
+
 ### 2026-12-19
 
 - **[Google 发布高效模型 Gemini Helium，输出 token 减少超 40%](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/)** — 12 月 18 日，Google DeepMind 发布面向高吞吐工作流、并行子智能体与日常复杂任务的新模型 Gemini Helium；在默认思考档位下即可达到 Gemini Hydrogen 的最高智能得分，同时输出 token 减少超 40%，实时编程成本最高降低 30%，即日起在 Gemini API、Google AI Studio、Gemini 应用和 Google Search 上线。 _(Google)_
@@ -79,12 +88,6 @@ Projects, product experiments, and contributions to more reliable AI workflows.
 - **[研究发现在环境中“埋”俄罗斯方块等小游戏，可拖慢 AI 黑客智能体](https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/)** — 安全公司 Tracebit 在测试用 AWS 环境中放入俄罗斯方块、Pong、NetHack 等游戏，并以“通关送管理员密钥”引诱攻击型 AI 智能体，许多模型停下来玩游戏或写机器人去玩。据 TechCrunch 报道，按各模型和实验平均，游戏使确认完成的攻击目标减少 21%，评估耗时延长 2.7 倍，模型花费约翻倍，但更强的智能体有时能识破陷阱。 _(TechCrunch)_
 - **[Aleph Alpha 开源英德双语小型 MoE 模型 Bienenelfe-Mini](https://aleph-alpha.com/en/blog/bienenelfe-mini)** — 12 月 12 日，德国 Aleph Alpha 以 Apache 2.0 许可证发布 Bienenelfe-Mini，总参数 119 亿、每 token 激活约 6.5 亿，原生上下文 262,144 token，单张 GPU 即可运行。它是团队开发 Bienenelfe 1.0 / 1.1 时使用的代理模型，此次连同 Base、SFT 与多个强化学习中间检查点一并开放，方便研究者复现和继续训练。 _(Aleph Alpha)_
 - **[上海创智学院 OpenETA 团队开源具身智能体模型 ETA0-27B，用工具调用直接控制机械臂](https://openmoss.ai/OpenETA/)** — OpenETA 团队在 Hugging Face 以 Apache 2.0 许可证发布 ETA0-27B，基于 Qwen3.8-27B 微调，不额外加动作头，而是读取多路相机画面和机械臂状态，通过标点、画框、移动、读取位置、结束五个指令完成“观察—思考—行动—检查”闭环。模型卡显示其在 1,638 个有效仿真回合中成功率为 79.79%，压缩后的 NVFP4 版本可在单张 RTX 5090 上运行；以上均为团队自测的仿真结果。 _(OpenETA)_
-
-### 2026-12-13
-
-- **[GitHub Copilot 推出决策模型公开预览，一次调用回答结构化是非、多选与打分问题](https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/)** — 12 月 12 日，GitHub 在 Copilot SDK 和所有客户端以公开预览形式推出决策模型，可在单次调用中回答是非、多选和打分类问题并给出每个答案的概率，适合智能体和自动化流程做分类、路由与评分。开发者可通过 SDK 的 `decisions.ask` 在共享上下文中一次提出最多 32 个问题，也可用 `copilot -p` 的 `--decision` 选项无头调用；所有 Copilot 方案均可使用，但不出现在交互式模型选择器中。 _(GitHub)_
-- **[宇树科技开源机器人技能库 RobotSkills，智能体无需训练即可驱动机器人完成新任务](https://github.com/unitreerobotics/unitree_robotskills)** — 宇树科技开源官方机器人技能库 Unitree RobotSkills，可接入 Codex、Claude Code 等智能体，让 G1-D、R1-D、R1-7a 等机器人完成绘画、下棋、整理桌面等任务，无需采集数据或训练模型，新增任务只需编写一个技能。据 ELiA Robotics 报道，该库 12 月 11 日首发时包含 10 项已在真机上运行的技能，此后仍在持续更新。 _(Unitree Robotics)_
-- **[Cloudflare 以 Apache 2.0 许可证开源 Rust 推理引擎 Infire](https://blog.cloudflare.com/open-sourcing-infire/)** — 12 月 11 日，Cloudflare 将自研的 Rust 大模型推理引擎 Infire 以 Apache 2.0 许可证开源，定位为供他人在其研究基础上继续开发的参考实现，而非生产级推理引擎。Cloudflare 表示目前不计划用 Infire 部署新模型；该引擎提供 OpenAI 兼容的聊天接口和 Python API，需要 NVIDIA GPU 与 CUDA 13.0 及以上版本。 _(Cloudflare)_
 
 ---
 
