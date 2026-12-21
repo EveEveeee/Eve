@@ -48,6 +48,10 @@ Projects, product experiments, and contributions to more reliable AI workflows.
 
 每日精选 AI 产品 / 模型 / Agent 动态（自动更新）。
 
+### 2026-12-21
+
+- **[OpenAI 宣称攻克千禧年大奖难题“BSD 猜想”](https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem)** — 12 月 20 日，OpenAI 科学家 Dan Roberts 在 X 发文称团队在其公开数学成果库中发布了“千禧年更新”，宣称借助未公开的前沿模型解决了困扰学界约 60 年的七大千禧年大奖难题之一——贝赫和斯维纳通-戴尔猜想（Birch and Swinnerton-Dyer conjecture，涉及椭圆曲线方程的解）；该结果尚未获得克雷数学研究所认可，按规定需公开发表并经受至少两年学界检验。 _(The Verge)_
+
 ### 2026-12-20
 
 - **[Anthropic 扩大 AI 研发安全限制，下一代 Opus 将屏蔽大模型预训练研究](https://www.anthropic.com/news/expanding-safeguards-ai-research)** — 12 月 18 日，Anthropic 联合创始人兼负责任扩展官 Sam McCandlish 宣布，从下一代 Opus 模型起将屏蔽大语言模型预训练阶段的相关研究，并对自 Claude Fable 5.2 以来的公开发布模型调整训练方式以放缓其在 LLM 研发上的能力跃升；金融模型、推荐系统与反欺诈等非 LLM 研发不受影响，被拦截任务仍可切换回早期 Claude 模型继续。 _(Anthropic)_
@@ -79,15 +83,6 @@ Projects, product experiments, and contributions to more reliable AI workflows.
 
 - **[OpenAI 推出 Skydive：用语音或文字直接操控 Mac 电脑](https://openai.com/index/meet-skydive)** — 12 月 14 日，OpenAI 在 ChatGPT macOS 桌面应用中推出 Skydive，用户说话或打字即可让它看屏幕、点击、输入并在各应用间操作，官方称速度比 ChatGPT 现有的电脑操作能力快 10 倍以上，并可在屏幕上叠加图示说明正在做什么。首批面向欧洲经济区、英国和瑞士以外的 Pro 用户及全球 Business Premium 用户开放，Windows 版本即将推出。 _(OpenAI)_
 - **[Google 推出全新主动式 Gemini 智能体，在一个持续对话中处理日程、邮件和跑腿任务](https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/)** — 12 月 14 日，Google 在 Gemini 应用新增「Agent」标签页，首批在美国、加拿大、澳大利亚和韩国免费上线，覆盖移动端、网页、macOS 和 Windows。它在一个持续对话中记住上下文，每天早上汇总优先事项、日程冲突和收件箱要点，可整理 Google 日历、起草 Gmail 回复、比价并致电商家；Gemini Live 同步在全球 70 多种语言中加入新的智能体能力。 _(Google)_
-
-### 2026-12-14
-
-- **[OpenAI 在 GitHub 公开 12 篇 AI 数学手稿，覆盖扩展黎曼猜想、abc 猜想与 Schanuel 猜想](https://www.scientificamerican.com/article/math-war-erupts-as-openai-undercuts-anthropic-proof-claims/)** — 当地时间 12 月 12 日，OpenAI 在其公开数学仓库一次性发布 12 篇研究手稿及配套 Lean 形式化证明材料，称均出自一款尚未公开的内部模型；外部数学家已核验其中一部分，也在另一些证明中发现了错误，OpenAI 表示这些成果尚未经过数学界的独立验证。 _(Scientific American)_
-- **[MiniMax 订阅套餐 M Plan 上线 DeepSeek Flash 模型](https://eu.36kr.com/zh/p/4111312497690112)** — 12 月 13 日，MiniMax 宣布 M Plan 订阅套餐除自有模型外，正式支持自部署的 DeepSeek Flash 模型，用户可在 MiniMax Code 及任何 Agent 工具中直接使用；API 价格与 DeepSeek 官方刊例价一致并对齐峰谷分时定价，M Plan 另提供数倍用量倍率。 _(36氪 / 界面新闻)_
-- **[Anthropic 公布近 50 万名 Claude 用户访谈结果，“更安全的 AI”是最大诉求](https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/)** — Anthropic 发布对 490,074 名 Claude 与 Claude Code 用户的访谈结果：被问到希望公司做出什么改变时，32% 希望 AI 开发更安全，27% 希望改善可及性；富裕国家用户更关注安全，较不富裕国家用户更常提到 AI 太贵。Anthropic 也说明样本仅为自家用户，并不代表大众。 _(TechCrunch)_
-- **[研究发现在环境中“埋”俄罗斯方块等小游戏，可拖慢 AI 黑客智能体](https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/)** — 安全公司 Tracebit 在测试用 AWS 环境中放入俄罗斯方块、Pong、NetHack 等游戏，并以“通关送管理员密钥”引诱攻击型 AI 智能体，许多模型停下来玩游戏或写机器人去玩。据 TechCrunch 报道，按各模型和实验平均，游戏使确认完成的攻击目标减少 21%，评估耗时延长 2.7 倍，模型花费约翻倍，但更强的智能体有时能识破陷阱。 _(TechCrunch)_
-- **[Aleph Alpha 开源英德双语小型 MoE 模型 Bienenelfe-Mini](https://aleph-alpha.com/en/blog/bienenelfe-mini)** — 12 月 12 日，德国 Aleph Alpha 以 Apache 2.0 许可证发布 Bienenelfe-Mini，总参数 119 亿、每 token 激活约 6.5 亿，原生上下文 262,144 token，单张 GPU 即可运行。它是团队开发 Bienenelfe 1.0 / 1.1 时使用的代理模型，此次连同 Base、SFT 与多个强化学习中间检查点一并开放，方便研究者复现和继续训练。 _(Aleph Alpha)_
-- **[上海创智学院 OpenETA 团队开源具身智能体模型 ETA0-27B，用工具调用直接控制机械臂](https://openmoss.ai/OpenETA/)** — OpenETA 团队在 Hugging Face 以 Apache 2.0 许可证发布 ETA0-27B，基于 Qwen3.8-27B 微调，不额外加动作头，而是读取多路相机画面和机械臂状态，通过标点、画框、移动、读取位置、结束五个指令完成“观察—思考—行动—检查”闭环。模型卡显示其在 1,638 个有效仿真回合中成功率为 79.79%，压缩后的 NVFP4 版本可在单张 RTX 5090 上运行；以上均为团队自测的仿真结果。 _(OpenETA)_
 
 ---
 
