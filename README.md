@@ -48,6 +48,10 @@ Projects, product experiments, and contributions to more reliable AI workflows.
 
 每日精选 AI 产品 / 模型 / Agent 动态（自动更新）。
 
+### 2026-12-22
+
+- **[Anthropic 发布 Claude Sonnet 5.6 与 Opus 5.6，新增“3D Build”三维建模能力](https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/)** — 12 月 21 日，Anthropic 将 Sonnet 和 Opus 模型升级至 5.6 版本，定价保持不变，在编程与法律等商业任务基准上表现提升，并加强了网络安全、生物、密码学研究及大模型预训练相关的安全护栏；新版本同步推出“3D Build”Artifact，可生成支持编辑、分享或导出至独立 CAD 软件的 3D 模型（早期测试中 Unity 曾用 Opus 5.6 预发布版构建其蒙特利尔办公室的实时三维模型）。 _(TechCrunch)_
+
 ### 2026-12-21
 
 - **[OpenAI 宣称攻克千禧年大奖难题“BSD 猜想”](https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem)** — 12 月 20 日，OpenAI 科学家 Dan Roberts 在 X 发文称团队在其公开数学成果库中发布了“千禧年更新”，宣称借助未公开的前沿模型解决了困扰学界约 60 年的七大千禧年大奖难题之一——贝赫和斯维纳通-戴尔猜想（Birch and Swinnerton-Dyer conjecture，涉及椭圆曲线方程的解）；该结果尚未获得克雷数学研究所认可，按规定需公开发表并经受至少两年学界检验。 _(The Verge)_
@@ -78,11 +82,6 @@ Projects, product experiments, and contributions to more reliable AI workflows.
 - **[英伟达发布首个开放权重决策模型 Nemotron 3.5 Decision](https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/)** — 12 月 15 日，英伟达发布 80 亿参数的开放权重决策模型 Nemotron 3.5 Decision，可从 Hugging Face 获取，并支持用自有数据继续训练以提升速度和准确率，常与 AI 智能体搭配做概率判断，低置信度的决策可交给更大的模型或人工处理。据 TechCrunch 报道，决策模型今年因初创公司 TypeSafe AI 的 Jev 走红，亚马逊、微软、Google、Cloudflare 和 Perplexity 也已推出同类产品。 _(TechCrunch)_
 - **[商汤发布日日新 SenseNova 6.9 Flash，打通三维场景构建与代码生成视频](https://finance.sina.com.cn/jjxw/2026-12-15/doc-inkefhin7386284.shtml)** — 12 月 15 日，商汤科技发布 SenseNova 6.9 Flash，可协同 Blender 根据创意描述构建三维场景，并支持通过代码生成视频（Code2Video）。商汤称其在 DeepSWE、AutomationBench 等评测中领先 1T 参数以内的模型，数据分析、办公和复杂工作流处理比肩 3T 参数旗舰模型；已接入 Seko、小浣熊等产品，API 定价为每百万 token 输入 1 元、输出 4 元。 _(新浪科技)_
 - **[Google DeepMind 推出音乐模型 Lyria 4，可先规划整首歌并局部修改](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/)** — 12 月 15 日，Google DeepMind 发布 Lyria 4：生成前先规划歌曲结构，可围绕用户自己的录音创作，并能只改某一段落或某件乐器而保留其余部分。它可生成约 45 秒到 5 分钟的 48 kHz 立体声歌曲，同时给出歌曲结构与歌词，即日起在 Google Flow Music、Gemini API 和 Google AI Studio 等渠道推出。 _(Google)_
-
-### 2026-12-15
-
-- **[OpenAI 推出 Skydive：用语音或文字直接操控 Mac 电脑](https://openai.com/index/meet-skydive)** — 12 月 14 日，OpenAI 在 ChatGPT macOS 桌面应用中推出 Skydive，用户说话或打字即可让它看屏幕、点击、输入并在各应用间操作，官方称速度比 ChatGPT 现有的电脑操作能力快 10 倍以上，并可在屏幕上叠加图示说明正在做什么。首批面向欧洲经济区、英国和瑞士以外的 Pro 用户及全球 Business Premium 用户开放，Windows 版本即将推出。 _(OpenAI)_
-- **[Google 推出全新主动式 Gemini 智能体，在一个持续对话中处理日程、邮件和跑腿任务](https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/)** — 12 月 14 日，Google 在 Gemini 应用新增「Agent」标签页，首批在美国、加拿大、澳大利亚和韩国免费上线，覆盖移动端、网页、macOS 和 Windows。它在一个持续对话中记住上下文，每天早上汇总优先事项、日程冲突和收件箱要点，可整理 Google 日历、起草 Gmail 回复、比价并致电商家；Gemini Live 同步在全球 70 多种语言中加入新的智能体能力。 _(Google)_
 
 ---
 
