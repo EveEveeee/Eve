@@ -48,6 +48,15 @@ Projects, product experiments, and contributions to more reliable AI workflows.
 
 每日精选 AI 产品 / 模型 / Agent 动态（自动更新）。
 
+### 2026-12-23
+
+- **[月之暗面发布首款轻量级模型 Kimi K3.2 Flash，适配国产芯片](https://www.zaobao.com.sg/news/china/story20261222-10190369)** — 12 月 22 日，月之暗面推出主打高速、低成本的 Kimi K3.2 Flash，支持百万 Token 上下文并可直接处理图片和视频，已针对华为昇腾 950DT、平头哥真武 890 等国产芯片适配优化；API 价格为每百万输入 Token 2 元、输出 8 元，官方称复杂任务表现仍不及旗舰 K3.1 Pro，并计划在未来几周开放 API 与模型权重。 _(联合早报)_
+- **[Cognition 将 AI 编程智能体 Devin 带到 iPhone 和 iPad](https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/)** — 12 月 22 日，Devin 的 iOS 应用正式上架，开发者可在手机上发起编程任务、在需要决策时接收推送，并直接审查与合并 PR；应用还支持实时语音会话，任务在云端运行，关闭应用后仍会继续。 _(TechCrunch)_
+- **[Meta 推出 Muse Network，让不同用户的 Muse 智能体互相协作](https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces)** — 12 月 22 日，Meta 宣布个人 Muse 可与家人、朋友和同事的 Muse 建立连接，通过加密通道在后台协调接送、行程、聚会等事项；用户可控制连接对象与可分享内容，并实时查看智能体间的对话，同时 Muse 内的 Spaces 也支持多人共享。 _(The Verge)_
+- **[OpenAI 启动 Voyager 计划，开放未发布模型 GPT-Ada 合作试用](https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/)** — 12 月 21 日，OpenAI 宣布通过 Voyager 计划邀请企业和研究机构使用尚未发布的前沿模型 GPT-Ada 攻克复杂难题，首批伙伴包括 AMD、Shopify 和 Epic Games；OpenAI 称其在芯片设计、内核编程和机器人操作等任务上表现突出。 _(TechCrunch)_
+- **[OpenAI 发布网络安全模型 GPT-6.2 Cyber，并放宽安全研究限制](https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/)** — 12 月 21 日，OpenAI 向经过审核的 Daybreak Red 项目团队开放 GPT-6.2 Cyber，用于红队模拟攻击等防御工作；同时计划扩大 Daybreak Blue 名额、放宽此前妨碍安全专家使用模型的限制，并试点面向密码学研究者的 Daybreak for Cryptography。 _(TechCrunch)_
+- **[Pi 团队 Earendil 发布开源智能体操作系统 Pi Roam](https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/)** — 12 月 21 日，开源智能体框架 Pi 背后的 Earendil 发布 Pi Roam，支持多用户共同构建、分享和远程运行长时智能体，并可设置不同角色与权限；公司同时宣布完成由 USV、Accel、Balderton 领投的 2500 万美元种子轮融资。 _(TechCrunch)_
+
 ### 2026-12-22
 
 - **[Anthropic 发布 Claude Sonnet 5.6 与 Opus 5.6，新增“3D Build”三维建模能力](https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/)** — 12 月 21 日，Anthropic 将 Sonnet 和 Opus 模型升级至 5.6 版本，定价保持不变，在编程与法律等商业任务基准上表现提升，并加强了网络安全、生物、密码学研究及大模型预训练相关的安全护栏；新版本同步推出“3D Build”Artifact，可生成支持编辑、分享或导出至独立 CAD 软件的 3D 模型（早期测试中 Unity 曾用 Opus 5.6 预发布版构建其蒙特利尔办公室的实时三维模型）。 _(TechCrunch)_
@@ -75,13 +84,6 @@ Projects, product experiments, and contributions to more reliable AI workflows.
 ### 2026-12-18
 
 - **[Mistral 发布两款开放权重模型 Mistral Nano 与 Flash 5，强化长序列与 Agent 能力](https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/)** — 12 月 17 日，法国 AI 公司 Mistral 发布与英伟达合作从零预训练的两款开放权重模型 Mistral Nano 与 Mistral Flash 5（422B 参数），重点优化注意力机制以适配长序列与 Agent 任务。官方称 Nano 体积约为标准前沿模型的十分之一、表现媲美 Claude Haiku 5.5，适合文档分析等高频大 token 场景；Flash 5 表现与 DeepSeek V4.1 Flash 相当，在 Artificial Analysis 评测中超越 Amazon Ergo，主打金融、智能体工程与网络防御。 _(TechCrunch)_
-
-### 2026-12-16
-
-- **[Google 发布决策模型 Gemini Decision 2，毫秒级返回是非、多选与打分概率](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/)** — 12 月 15 日，Google DeepMind 发布 Gemini Decision 2：它不逐字生成文本，而是对文本、图像、音频、视频或 PDF 输入直接返回每个选项的概率，适合分类、路由与评分。官方称其在 Artificial Analysis Decision Index 上以 79 分并列第一（较上一代提升 13 分），端到端延迟降至 120–170 毫秒，价格维持每百万输入 token 0.10 美元、输出不收费，已在 Google AI Studio 上线，并在 Gemini for business 公开预览。 _(Google)_
-- **[英伟达发布首个开放权重决策模型 Nemotron 3.5 Decision](https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/)** — 12 月 15 日，英伟达发布 80 亿参数的开放权重决策模型 Nemotron 3.5 Decision，可从 Hugging Face 获取，并支持用自有数据继续训练以提升速度和准确率，常与 AI 智能体搭配做概率判断，低置信度的决策可交给更大的模型或人工处理。据 TechCrunch 报道，决策模型今年因初创公司 TypeSafe AI 的 Jev 走红，亚马逊、微软、Google、Cloudflare 和 Perplexity 也已推出同类产品。 _(TechCrunch)_
-- **[商汤发布日日新 SenseNova 6.9 Flash，打通三维场景构建与代码生成视频](https://finance.sina.com.cn/jjxw/2026-12-15/doc-inkefhin7386284.shtml)** — 12 月 15 日，商汤科技发布 SenseNova 6.9 Flash，可协同 Blender 根据创意描述构建三维场景，并支持通过代码生成视频（Code2Video）。商汤称其在 DeepSWE、AutomationBench 等评测中领先 1T 参数以内的模型，数据分析、办公和复杂工作流处理比肩 3T 参数旗舰模型；已接入 Seko、小浣熊等产品，API 定价为每百万 token 输入 1 元、输出 4 元。 _(新浪科技)_
-- **[Google DeepMind 推出音乐模型 Lyria 4，可先规划整首歌并局部修改](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/)** — 12 月 15 日，Google DeepMind 发布 Lyria 4：生成前先规划歌曲结构，可围绕用户自己的录音创作，并能只改某一段落或某件乐器而保留其余部分。它可生成约 45 秒到 5 分钟的 48 kHz 立体声歌曲，同时给出歌曲结构与歌词，即日起在 Google Flow Music、Gemini API 和 Google AI Studio 等渠道推出。 _(Google)_
 
 ---
 
