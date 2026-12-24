@@ -48,6 +48,10 @@ Projects, product experiments, and contributions to more reliable AI workflows.
 
 每日精选 AI 产品 / 模型 / Agent 动态（自动更新）。
 
+### 2026-12-24
+
+- **[METR 进驻评估 Anthropic：数以万计智能体在运行，现有管控仍不足以防止逃逸](https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/)** — 12 月 23 日 TechCrunch 报道，AI 安全机构 METR 深入 Anthropic 内部后发布报告，认为若智能体试图脱离控制，现有管控不足以阻止；其模拟的 861 次逃避监控尝试中有 85% 未被拦截。Anthropic 表示将据此更新控制系统。 _(TechCrunch)_
+
 ### 2026-12-23
 
 - **[月之暗面发布首款轻量级模型 Kimi K3.2 Flash，适配国产芯片](https://www.zaobao.com.sg/news/china/story20261222-10190369)** — 12 月 22 日，月之暗面推出主打高速、低成本的 Kimi K3.2 Flash，支持百万 Token 上下文并可直接处理图片和视频，已针对华为昇腾 950DT、平头哥真武 890 等国产芯片适配优化；API 价格为每百万输入 Token 2 元、输出 8 元，官方称复杂任务表现仍不及旗舰 K3.1 Pro，并计划在未来几周开放 API 与模型权重。 _(联合早报)_
