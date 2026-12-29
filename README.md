@@ -48,6 +48,12 @@ Projects, product experiments, and contributions to more reliable AI workflows.
 
 每日精选 AI 产品 / 模型 / Agent 动态（自动更新）。
 
+### 2026-12-29
+
+- **[腾讯混元发布物理世界智能体 Hypa，复用编程智能体框架操控机器人](https://www.ithome.com/1/048/787.htm)** — 12 月 28 日，腾讯混元公布物理世界智能体研究成果 Hypa 及面向机器人操作的 Hy4-Hypa 模型；该方案复用 Claude Code、Codex 等编程智能体运行框架并通过 5 个基础接口控制机械臂，在双臂桌面仿真基准中将平均任务成功率从 34.0% 提升至 64.7%，单任务成本降低约 59%。 _(IT之家)_
+- **[Google 为 Gemini Carbon 和 Neon 模型增设密码学安全防护](https://www.pcmag.com/news/google-adds-safeguards-to-stop-gemini-models-from-breaking-cryptography)** — 12 月 27 日，Google 宣布将更新生成式 AI 禁止使用政策并为最新的 Gemini Carbon 和 Neon 模型加入新防护，拒绝协助破解广泛使用的加密方案或削弱其数学难题假设，同时仍支持后量子密码迁移、防御性安全与教学研究。 _(PCMag)_
+- **[据报 OpenAI 探索对外销售自研 AI 芯片 Jalapeño，以提振营收为万亿美元 IPO 铺路](https://cryptobriefing.com/openai-ipo-strategy-2027/)** — 12 月 28 日援引英国《金融时报》报道，在投资者要求控成本、加速营收增长的压力下，OpenAI 正考虑向第三方出售与博通合作研发的自研 AI 芯片 Jalapeño，以降低算力成本并开辟新收入来源，支撑其 2027 年潜在的超 1 万亿美元估值 IPO。 _(CryptoBriefing / FT)_
+
 ### 2026-12-26
 
 - **[特朗普表示将签署收紧对华 AI 芯片出口的法案](https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know)** — 12 月 24 日（美东时间），特朗普表示将签署已获国会通过的《出口管制现代化法案》；法案要求最先进的 AI 芯片配备追踪机制并定期核验所在位置，同时提高违规处罚力度。 _(Al Jazeera)_
@@ -68,23 +74,6 @@ Projects, product experiments, and contributions to more reliable AI workflows.
 - **[OpenAI 启动 Voyager 计划，开放未发布模型 GPT-Ada 合作试用](https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/)** — 12 月 21 日，OpenAI 宣布通过 Voyager 计划邀请企业和研究机构使用尚未发布的前沿模型 GPT-Ada 攻克复杂难题，首批伙伴包括 AMD、Shopify 和 Epic Games；OpenAI 称其在芯片设计、内核编程和机器人操作等任务上表现突出。 _(TechCrunch)_
 - **[OpenAI 发布网络安全模型 GPT-6.2 Cyber，并放宽安全研究限制](https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/)** — 12 月 21 日，OpenAI 向经过审核的 Daybreak Red 项目团队开放 GPT-6.2 Cyber，用于红队模拟攻击等防御工作；同时计划扩大 Daybreak Blue 名额、放宽此前妨碍安全专家使用模型的限制，并试点面向密码学研究者的 Daybreak for Cryptography。 _(TechCrunch)_
 - **[Pi 团队 Earendil 发布开源智能体操作系统 Pi Roam](https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/)** — 12 月 21 日，开源智能体框架 Pi 背后的 Earendil 发布 Pi Roam，支持多用户共同构建、分享和远程运行长时智能体，并可设置不同角色与权限；公司同时宣布完成由 USV、Accel、Balderton 领投的 2500 万美元种子轮融资。 _(TechCrunch)_
-
-### 2026-12-22
-
-- **[Anthropic 发布 Claude Sonnet 5.6 与 Opus 5.6，新增“3D Build”三维建模能力](https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/)** — 12 月 21 日，Anthropic 将 Sonnet 和 Opus 模型升级至 5.6 版本，定价保持不变，在编程与法律等商业任务基准上表现提升，并加强了网络安全、生物、密码学研究及大模型预训练相关的安全护栏；新版本同步推出“3D Build”Artifact，可生成支持编辑、分享或导出至独立 CAD 软件的 3D 模型（早期测试中 Unity 曾用 Opus 5.6 预发布版构建其蒙特利尔办公室的实时三维模型）。 _(TechCrunch)_
-
-### 2026-12-21
-
-- **[OpenAI 宣称攻克千禧年大奖难题“BSD 猜想”](https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem)** — 12 月 20 日，OpenAI 科学家 Dan Roberts 在 X 发文称团队在其公开数学成果库中发布了“千禧年更新”，宣称借助未公开的前沿模型解决了困扰学界约 60 年的七大千禧年大奖难题之一——贝赫和斯维纳通-戴尔猜想（Birch and Swinnerton-Dyer conjecture，涉及椭圆曲线方程的解）；该结果尚未获得克雷数学研究所认可，按规定需公开发表并经受至少两年学界检验。 _(The Verge)_
-
-### 2026-12-20
-
-- **[Anthropic 扩大 AI 研发安全限制，下一代 Opus 将屏蔽大模型预训练研究](https://www.anthropic.com/news/expanding-safeguards-ai-research)** — 12 月 18 日，Anthropic 联合创始人兼负责任扩展官 Sam McCandlish 宣布，从下一代 Opus 模型起将屏蔽大语言模型预训练阶段的相关研究，并对自 Claude Fable 5.2 以来的公开发布模型调整训练方式以放缓其在 LLM 研发上的能力跃升；金融模型、推荐系统与反欺诈等非 LLM 研发不受影响，被拦截任务仍可切换回早期 Claude 模型继续。 _(Anthropic)_
-- **[英伟达开源编程智能体模型 Nemotron-Labs Cascade-3，30B MoE 仅激活 3B 参数](https://research.nvidia.com/labs/nemotron/nemotron-cascade-3/)** — 12 月 18 日，英伟达发布开放权重混合专家模型 Nemotron-Labs Cascade-3（总参数 30B、每 token 激活 3B），采用 Cascade RL 与多领域在线策略蒸馏（MOPD）训练；团队构建了近 100 万个环境与任务，覆盖软件工程、终端操作、前端开发、网络安全与 3D 创作等智能体编程场景，权重已在 Hugging Face 开放。 _(NVIDIA)_
-- **[Prime Intellect 开源 284B 递归语言模型 INTELLECT-4，面向长程智能体任务](https://www.primeintellect.ai/blog/intellect-4)** — 12 月 18 日，Prime Intellect 发布基于 DeepSeek-V4-Flash 基座完成后训练的开放权重 MoE 模型 INTELLECT-4（总参数 284B、激活 13B、1M 上下文），原生训练为递归语言模型（RLM）并与 Prime Agent 协同设计；支持在持久 Python 内核中编写代码调用工具、向子智能体委派任务及自主压缩上下文，权重与训练框架已同步开源。 _(Prime Intellect)_
-- **[Roblox 收购 AI 创企 Customuse 与 Flowstate，补齐 3D 资产生成与视频评测链路](https://about.roblox.com/newsroom/2026/12/roblox-expands-ai-capabilities-through-acquisition-of-customuse-and-flowstate)** — 12 月 18 日，Roblox 宣布收购 3D AI 资产创作平台 Customuse 与视频智能评测层 Flowstate；Customuse 将把提示词生成与修改 3D 资产的工作流接入 Studio 和 Build（同时服务创作者与其智能体），Flowstate 则用于为生成工具提供视频理解与质量校验，目前 Roblox 头部百款游戏中已有超 80% 的创作者使用 AI 工具。 _(Roblox)_
-- **[Google DeepMind 可解释性团队负责人 Neel Nanda 离职，呼吁放缓脚步防范“AI 切尔诺贝利”](https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown)** — 12 月 18 日，据《卫报》报道，Google DeepMind 机制可解释性团队负责人 Neel Nanda 宣布辞职，警告当前 AI 行业推进过快、正面临失去监控模型内部运行能力的风险，甚至可能引发类似“AI 切尔诺贝利”的重大安全事件，并呼吁行业放慢节奏。 _(The Guardian)_
-- **[EFF 呼吁 Google 允许所有用户关闭搜索中的 AI 功能，并推出去 AI 概览浏览器插件](https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/)** — 12 月 18 日，在 Google 与美国联邦贸易委员会（FTC）达成 10 亿美元和解并同意允许学校关闭搜索 AI 功能后，数字权利组织电子前沿基金会（EFF）公开要求 Google 向所有普通用户开放同等关闭选项，并同步发布一款可从 Google 搜索结果中移除 AI 概览（AI Overviews）的浏览器扩展。 _(TechCrunch)_
 
 ---
 
